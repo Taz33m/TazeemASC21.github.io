@@ -1,8 +1,11 @@
-# TazeemASC21.github.io
+# Education vs. Entertainment
 
-Welcome to Entertainment to Education ratio where you can catalogue the amount of time you spend, in minutes, in both domains.
-This is a very simple website.
-The premise of it is that in the modern day we spend too much time on social media and TV, 
-paying the various industries that profit off of your attention than paying yourself.
-You're worth so much more than that queen/king.
-Take control!
+My first coding project, built in June 2022 with HTML, CSS, and JavaScript in [JSFiddle](https://jsfiddle.net/vuc4783L/).
+
+I wanted to see how much time I spent learning something new compared with watching TV or scrolling through social media. So I made a little page that puts those two numbers side by side.
+
+**[Try it on GitHub Pages](https://taz33m.github.io/TazeemASC21.github.io/)**
+
+Pick a day and enter your minutes of **Entertainment** on the left and **Education** on the right. For example, 60 minutes watching a show and 30 minutes learning to code works out to one minute of learning for every two minutes of entertainment.
+
+There's no perfect ratio. The question I wanted to answer was simple. *Did I make time for something I wanted to learn today?*
